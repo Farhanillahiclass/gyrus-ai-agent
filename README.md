@@ -1,3 +1,7 @@
+<p align="center"><img src="./portfolio-visuals/readme-cover.svg" alt="GYRUS — Local-First AI Desktop Assistant project visual" width="100%"></p>
+
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/projects/candidates/gyrus-ai-agent/README.md">Portfolio case study</a> · <a href="https://youtu.be/VoCrIiGrgeU">Watch demo</a> · <a href="https://github.com/Farhanillahiclass/gyrus-ai-agent">Canonical source repository</a></p>
+
 # GYRUS
 
 > **A local-first AI desktop assistant for voice interaction, PC automation, research, productivity, and persistent personal memory.**
