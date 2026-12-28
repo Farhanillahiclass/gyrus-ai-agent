@@ -2,6 +2,8 @@
 
 # GYRUS
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/gyrus-ai-agent/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/gyrus-ai-agent?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 <p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-25364a?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/llama.cpp-25364a?style=for-the-badge&logo=llamacpp&logoColor=white" alt="llama.cpp"> <img src="https://img.shields.io/badge/Playwright-25364a?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"> <img src="https://img.shields.io/badge/HTML5-25364a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-25364a?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-25364a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"></p>
 
 > **A local-first AI desktop assistant for voice interaction, PC automation, research, productivity, and persistent personal memory.**
