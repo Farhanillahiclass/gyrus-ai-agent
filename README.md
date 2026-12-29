@@ -1,4 +1,10 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="GYRUS — Local-First AI Desktop Assistant isometric project banner" width="100%"></p>
+
 # GYRUS
+
+<p align="center"><a href="https://github.com/Farhanillahiclass/gyrus-ai-agent/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/gyrus-ai-agent?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-25364a?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/llama.cpp-25364a?style=for-the-badge&logo=llamacpp&logoColor=white" alt="llama.cpp"> <img src="https://img.shields.io/badge/Playwright-25364a?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"> <img src="https://img.shields.io/badge/HTML5-25364a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-25364a?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-25364a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"></p>
 
 > **A local-first AI desktop assistant for voice interaction, PC automation, research, productivity, and persistent personal memory.**
 
@@ -528,3 +534,31 @@ See [`LICENSE`](LICENSE) for the full license text.
 ## ⭐ GYRUS
 
 **A local-first AI command center connecting conversation, automation, productivity, and desktop intelligence in one system.**
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="GYRUS — Local-First AI Desktop Assistant architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="GYRUS — Local-First AI Desktop Assistant capability cards" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-25364a?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/llama.cpp-25364a?style=for-the-badge&logo=llamacpp&logoColor=white" alt="llama.cpp"> <img src="https://img.shields.io/badge/Playwright-25364a?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"> <img src="https://img.shields.io/badge/HTML5-25364a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-25364a?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-25364a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+
+
+## ⭐ Support this project
+
+[Star this repository](https://github.com/Farhanillahiclass/gyrus-ai-agent/stargazers) · [Share this project](https://github.com/Farhanillahiclass/gyrus-ai-agent) · [Open an issue](https://github.com/Farhanillahiclass/gyrus-ai-agent/issues)
+
+## 👋 Follow & connect
+
+- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Watch project demo](https://youtu.be/VoCrIiGrgeU)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
