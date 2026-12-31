@@ -556,7 +556,7 @@ See [`LICENSE`](LICENSE) for the full license text.
 - [GitHub profile / Follow](https://github.com/Farhanillahiclass)
 - [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
 - [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
-- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [YouTube](https://www.youtube.com/@LetsAutomateThat_n8n)
 - [Watch project demo](https://youtu.be/VoCrIiGrgeU)
 
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
